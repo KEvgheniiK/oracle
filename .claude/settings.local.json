@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Evghenii/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/a89cf165-0138-41c6-bb27-c237ed05ac0c/c47657dd-1b87-43e5-a6ac-9ba522f4dcdb/skills/docx/**)",
+      "Bash(pandoc --track-changes=all \"C:\\\\Users\\\\Evghenii\\\\Downloads\\\\oracle-plan.docx\" -o output.md)"
+    ]
+  }
+}

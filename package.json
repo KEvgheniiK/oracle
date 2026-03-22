@@ -1,0 +1,19 @@
+{
+  "name": "oracle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ORACLE Sports Prediction Engine",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "dev:api": "pnpm --filter @oracle/api dev",
+    "dev:scraper": "pnpm --filter @oracle/scraper dev"
+  },
+  "packageManager": "pnpm@10.4.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

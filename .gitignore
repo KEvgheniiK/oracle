@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+*.log
+.DS_Store
+Thumbs.db
+packages/mobile/.expo/
+packages/mobile/android/
+packages/mobile/ios/
+.turbo/
+*.tsbuildinfo
+coverage/
+backtest-results.json
+fine-tuning-dataset.jsonl

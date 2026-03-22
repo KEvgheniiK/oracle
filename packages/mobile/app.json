@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "ORACLE",
+    "slug": "oracle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "oracle",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050810",
+    "splash": {
+      "backgroundColor": "#050810"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.oracle.sports"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#050810"
+      },
+      "package": "com.oracle.sports"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

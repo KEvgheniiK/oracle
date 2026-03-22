@@ -1,0 +1,35 @@
+{
+  "name": "@oracle/scraper",
+  "version": "1.0.0",
+  "description": "ORACLE data scraper — UFC stats, odds, and news",
+  "main": "./dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "scrape:fighters": "tsx src/scrapers/ufc-fighters.ts",
+    "scrape:odds": "tsx src/scrapers/odds.ts"
+  },
+  "dependencies": {
+    "@oracle/shared": "workspace:*",
+    "cheerio": "^1.0.0",
+    "drizzle-orm": "^0.33.0",
+    "fast-xml-parser": "^4.4.0",
+    "node-cron": "^3.0.0",
+    "p-limit": "^6.1.0",
+    "pg": "^8.12.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.0",
+    "@types/pg": "^8.11.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
